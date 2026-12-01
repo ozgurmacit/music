@@ -640,7 +640,7 @@
 # 2025
 - [NEFS](https://open.spotify.com/album/31ZSrjbYkgaTAAYXQ0iYsF?si=nfhVln3rR9G0s6iklJ7m4Q) - [Jehan Barbur](https://open.spotify.com/artist/6PNzOVat5l7NQQC4lqY2Fo?si=tJnyGiuYRUe_inxVABHe8g)
 - [Shine on You Crazy Diamond](https://open.spotify.com/album/4B1bOlJb3djUjSzrVYDAkh?si=VpLIaMCgSVmVKPS9t7IqQA) - [Pink Floyd](https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9?si=y8CWJZgWRHeDzaj914UzMA) #favorite 
-- [Shot in the Dark - Stanfort '89 KZSU](https://open.spotify.com/album/5LE9d9fWdARNm3AU4nRnwZ?si=k1_UreLcRTKvY2pub1scnA) - [Primus](https://open.spotify.com/artist/64mPnRMMeudAet0E62ypkx?si=CzNODnm9Q2-dmGgjMOA-XQ) #live
+- [Shot in the Dark - Stanford '89 KZSU](https://open.spotify.com/album/5LE9d9fWdARNm3AU4nRnwZ?si=k1_UreLcRTKvY2pub1scnA) - [Primus](https://open.spotify.com/artist/64mPnRMMeudAet0E62ypkx?si=CzNODnm9Q2-dmGgjMOA-XQ) #live
 # 2026
 - [Dark Waters "Emigration Symphony"](https://open.spotify.com/album/51wj1V9olHld9aVM1GlMP6?si=0BhkeM8ATaCBJvYTHcjSoQ) - [Fuat Saka](https://open.spotify.com/artist/2nV0oHTtgkrV8rjV82IXei?si=eAFiF4ikRXSzdI2H7liIQQ)
 - [Don+t Settle – (Vol 1 – Transmissions East)](https://open.spotify.com/album/1turbfBjdvisgkk6XLfKB1?si=1eAwUFMaRwas1Hwl4JuTbQ) - [Glen Hansard](https://open.spotify.com/artist/3Caot8EtHX6wLpNF2wRzS0?si=8qUXyfbOSfCgPgYakBaQsg)
