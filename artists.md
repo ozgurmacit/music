@@ -116,6 +116,7 @@
 - [The Blues Brothers](https://open.spotify.com/artist/1cHFz6lrt7KAsBV8j2Ny1g?si=P5EqgABbTaOKBO3J9XuhjQ)
 - [The Clash](https://open.spotify.com/artist/3RGLhK1IP9jnYFH4BRFJBS?si=SCcv7KXmQZamjhwaZgOXGg)
 - [The Cranberries](https://open.spotify.com/artist/7t0rwkOPGlDPEhaOcVtOt9?si=cJjZdZhPQ5SCrQ08H7qD4w)
+- [The Dave Bruback Quartet](https://open.spotify.com/artist/4iRZAbYvBqnxrbs6K25aJ7?si=O8mH0G9fSqaJG-q4n8YJtg)
 - [The Doors](https://open.spotify.com/artist/22WZ7M8sxp5THdruNY3gXt?si=FRG4InakQX-G3aWJF3t6Vg)
 - [The Jimi Hendrix Experience](https://open.spotify.com/artist/776Uo845nYHJpNaStv1Ds4?si=Y4--5JtaSumRHf1LovcfHw)
 - [The Rolling Stones](https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe?si=w-Yx4vTEQ4GAIQLPPcc1DA)
