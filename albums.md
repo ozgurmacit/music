@@ -6,7 +6,7 @@
 # 1959
 - [Berry Is on Top](https://open.spotify.com/album/6eedtCtCjibu80yOhylSGL?si=DGqLfSMvQt-6d8jad78wGw) - [Chuck Berry](https://open.spotify.com/artist/293zczrfYafIItmnmM3coR?si=zPSW2u91R4SHKqcMEGcMvw)
 - [Mingus Ah Um](https://open.spotify.com/album/4Z8nWz3dGybOP7lhMZpcOo?si=VuxArLFqRLSDPCrI4dHvnQ) - [Charles Mingus](https://open.spotify.com/artist/1W8TbFzNS15VwsempfY12H?si=VkibvyKMTvOqhsdCUzRIjA)
-- [Time Out](https://open.spotify.com/album/6P3jzdPK5VMbzuJ2HcRt9y?si=CZGVFue8RJO_12rnEEDdCQ) - [The Dave Bruback Quartet](https://open.spotify.com/artist/4iRZAbYvBqnxrbs6K25aJ7?si=O8mH0G9fSqaJG-q4n8YJtg) #favourite
+- [Time Out](https://open.spotify.com/album/6P3jzdPK5VMbzuJ2HcRt9y?si=CZGVFue8RJO_12rnEEDdCQ) - [The Dave Bruback Quartet](https://open.spotify.com/artist/4iRZAbYvBqnxrbs6K25aJ7?si=O8mH0G9fSqaJG-q4n8YJtg) #favorite
 # 1961
 - [My Kind of Blues](https://open.spotify.com/album/7kNeq4xNzhFeHF9ZMnt6ka?si=9aRYcWsNT8Gs2A9CHkCDRw) - [B.B. King](https://open.spotify.com/artist/5xLSa7l4IV1gsQfhAMvl0U?si=XVJk1xhWSKmyptoKiSPXgg)
 # 1963
@@ -288,7 +288,7 @@
 # 1994
 - [Aacayipsin](https://open.spotify.com/album/06EBiLh3V0q2dOUdXnic7e?si=ZlhvkS5mQPSpNdtVUUm4hw) - [Tarkan](https://open.spotify.com/artist/2yMN0IP20GOaN6q0p0zL5k?si=UOVgUanJQt2R5_7NAjGLFg)
 - [Awake](https://open.spotify.com/album/4jP59Kwqvy3n09eUe1Cge7?si=kImVZPCuQQaC1AIAx1-GGA) - [Dream Theater](https://open.spotify.com/artist/2aaLAng2L2aWD2FClzwiep?si=0HkCv47IQAa7QwcPx2S2Qw)
-- [Bağlama Resitali, Vol. 1](https://open.spotify.com/album/2MZ32W8vsjeQS7fxXlB1Na?si=04a52KTqTQ-wk9BFGIvUnA) - [Arif Sağ](https://open.spotify.com/artist/1Nq4oosKQ4TQScASZpgbz0?si=NS7rbtM_TXa2maGSJXMu8w), [Musa Eroğlu](https://open.spotify.com/artist/295s7rUdwD6adgPiYMRUAM?si=3Z1LApbbSIq5K4BmbUunDw) #favourite
+- [Bağlama Resitali, Vol. 1](https://open.spotify.com/album/2MZ32W8vsjeQS7fxXlB1Na?si=04a52KTqTQ-wk9BFGIvUnA) - [Arif Sağ](https://open.spotify.com/artist/1Nq4oosKQ4TQScASZpgbz0?si=NS7rbtM_TXa2maGSJXMu8w), [Musa Eroğlu](https://open.spotify.com/artist/295s7rUdwD6adgPiYMRUAM?si=3Z1LApbbSIq5K4BmbUunDw) #favorite
 - [Barabar](https://open.spotify.com/album/79AcbVurkGzPKUDQcVmqtF?si=qDfK6lD8TPmEr39Xp7jS_Q) - [Ruhi Su](https://open.spotify.com/artist/5DmyXzZgwTmnHVsNtlb4bl?si=7E_fCjF-RXOyW_TaxuvQTg)
 - [Bu Şarkılar Adam Olmaz](https://open.spotify.com/album/3cpzDFaoNQwWtOdOxznoGo?si=QWZT4YtQRFOSwVLBTEgsHw) - [Bülent Ortaçgil](https://open.spotify.com/artist/1eY7YyYjc9jGnsHdJka906?si=uBHer_F1R8aAHmawbXCZBg)
 - [Grace](https://open.spotify.com/album/7yQtjAjhtNi76KRu05XWFS?si=ICCe_Q9MTSyuFN5DF6pFQw) - [Jeff Buckley](https://open.spotify.com/artist/3nnQpaTvKb5jCQabZefACI?si=liCxAPEXTH-hZHcVmzMezg)
@@ -366,7 +366,7 @@
 - [Joker](https://open.spotify.com/album/6IMpjk4oYcCHPjfm72CcjI?si=eWn05woXRyu8bT9pU8tFRg) - [Mirkelam](https://open.spotify.com/artist/7o8wIiSHxNMlXrtR1OWPH0?si=LqEM-Zb5Rsu0-K_FcgdWGQ)
 - [Karşılama](https://open.spotify.com/album/4VOf3ljoIZDRoy1YT2W1xd?si=JpRCMDwKSSue4VS-0KKv_A) - [Brenna MacCrimmon](https://open.spotify.com/artist/0zlAVWtDZKoSfDQprOg07y?si=dpeLa0q-R_2gyCVQxbeWcQ), [Selim Sesler](https://open.spotify.com/artist/1H4RsM1SDZVGLVli80d3sd?si=J-BCNY6OSdGELONA1BUmQA) #favorite 
 - [Kırmızı Buğday](https://open.spotify.com/album/6E4ojrZKa72EsTOtQjCUKK?si=pkj6ndhVTbeXRXhbOwSvTw) - [Cengiz Özkan](https://open.spotify.com/artist/3gmRDeSq9EIPP6pFSLi3FT?si=ftfzoxJsTAKCaboEsRihwg)
-- [Konser (1964 İstanbul Canlı Konseri)](https://open.spotify.com/album/13lCOekO8bFVfO0y0gBBGd?si=gNznXDlBRumWkax2QuarkA) - [Münir Nureddin Selçuk](https://open.spotify.com/artist/34SwvNRArpQFhBMIMWiugN?si=MjnbnFQxS_W6dgIJCLawbw) #live #favourite
+- [Konser (1964 İstanbul Canlı Konseri)](https://open.spotify.com/album/13lCOekO8bFVfO0y0gBBGd?si=gNznXDlBRumWkax2QuarkA) - [Münir Nureddin Selçuk](https://open.spotify.com/artist/34SwvNRArpQFhBMIMWiugN?si=MjnbnFQxS_W6dgIJCLawbw) #live #favorite
 - [Müzeyyen Senar ile "Bir Ömre Bedel"](https://open.spotify.com/album/1KzV5t8SHzZFtbfVZniIrn?si=f6_vx8GtQK2qhf_qczoXOw) - [Müzeyyen Senar](https://open.spotify.com/artist/7qMU11EGOWoOFrHlrHpbLd?si=gcq1ZKsGRQSEG20i9uUQNQ)
 - [Nefesim Nefesine](https://open.spotify.com/album/1VHXi3n1JhEr8PXQeOgP3v?si=mWELVS6jQgGpWQTW0ZBdEQ) - [Zülfü Livaneli](https://open.spotify.com/artist/3ZV2kReDeCXgw0RJaPV5wX?si=0VJDYSS8SUiOx1fuCNUMqg)
 - [Ostateczny Krach Systemu Korporacji](https://open.spotify.com/album/21Ym2UvMVgh2atYF7wVZLs?si=k2KnatxoQVmyguUTUBQPqw) - [Kult](https://open.spotify.com/artist/3QrpmDKMmvcSUTHH8xED93?si=-TvumGRQTEKtRyx0YuYrEg)
