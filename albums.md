@@ -546,6 +546,7 @@
 - [Aşk & Gurur](https://open.spotify.com/album/0A51xv1Gawe7C0XNfpUKaL?si=2K5May2gT92IJ9GnaCV3xA) - [Teoman](https://open.spotify.com/artist/40KlwpvpKEQtZTJgbml8lT?si=sUppkZABR0ShC1ByUXmj1w)
 - [Balkanatolia II/Annemden Rumeli Türküleri](https://open.spotify.com/album/65s5doD5U6qzSJ35xsDbqT?si=C32WWD8AS02RvnkFW1fQOA) - [Yıldız İbrahimova](https://open.spotify.com/artist/0gY2lNJ6Lkkul3emjvqU9j?si=euzM88vhR7KJz6Bci8MhUg)
 - [Canlı](https://open.spotify.com/album/2Zru76GSNPzqxCFWYRPIh0?si=LqZcAkmqSFyAZc3GricWuA) - [Duman](https://open.spotify.com/artist/6RTC1abMgBC7Krg6qJQHJh?si=b23YtpUlRQWwyfSRdogssg) #live 
+- [Cień Wielkiej Góry (Live)](https://open.spotify.com/album/2KHrdJFMSJNCnuylDaIesL?si=ZDuh1Dj9RMmGWeSERFAeIw) - [Budka Suflera](https://open.spotify.com/artist/68EJE3Q7SkpKvCUotVVthY?si=LTYd1XEpQROn7W8Y_IzP5Q) #live 
 - [Girbad-i Mihnet](https://open.spotify.com/album/0EKoBVQox0YJ4EmZn6u2Ut?si=Zuf1IJUXS5aKgE15L7EaxA) - [Erdal Erzincan](https://open.spotify.com/artist/0K1A8j2BAJOGSQ39DZQeoR?si=5JzPc1MPTd6ry5O5cOiAQw)
 - [Hisingen Blues](https://open.spotify.com/album/6mRafvUDkcPpM8vV8CXAyo?si=j6HR6uewTE6aLvHFQScxCg) - [Graveyard](https://open.spotify.com/artist/0hU5urLse5h1Z0b4zQkovL?si=U8AdLj7UQyuGdUJj2XHEUA)
 - [Jazz İstanbul Volume 2](https://open.spotify.com/album/41bBnMJ4x2WczVJXXNjeDw?si=UEoXQyIlSuqkLTzOEi7QgQ) - [Jülide Özçelik](https://open.spotify.com/artist/6pGwxFTe6ONT92Rb7v5wx2?si=yjMXEwMhRsub3BuSjQDJBw) #favorite
@@ -563,7 +564,6 @@
 # 2013
 - [A Thousand Faces: Act 1](https://open.spotify.com/album/6VDfgYq3UUUKFWfNAC4SXD?si=OPr3AaKESlOvmBIkUi2nMw) - [Beats Antique](https://open.spotify.com/artist/30DZgkaEYdezg2QMrMgrnm?si=fRBAQY3pQIWz2f_Xw2rsSA)
 - [Bağlama Orkestrası](https://open.spotify.com/album/4exINyr4jNNfE3eAg8ZF2v?si=p4evMB-vTcmw0glL2oUlZA) - [Erdal Erzincan](https://open.spotify.com/artist/0K1A8j2BAJOGSQ39DZQeoR?si=5JzPc1MPTd6ry5O5cOiAQw)
-- [Cień Wielkiej Góry (Live)](https://open.spotify.com/album/4xQvrenVlyI0iuzRxLUTyJ?si=R2DmgjysTVCGpnME8AvK6A) - [Budka Suflera](https://open.spotify.com/artist/68EJE3Q7SkpKvCUotVVthY?si=LTYd1XEpQROn7W8Y_IzP5Q) #live 
 - [Darmaduman](https://open.spotify.com/album/6MrE8aTkCV6xuSnVCRJ1Wz?si=0rzU1HB7TOqvvMQ9fGsYHA) - [Duman](https://open.spotify.com/artist/6RTC1abMgBC7Krg6qJQHJh?si=b23YtpUlRQWwyfSRdogssg)
 - [İkinci Cihan](https://open.spotify.com/album/5wus3J8sTuCDqQWZkzDVI0?si=F4tqt2pYRL-JuPrWh3Qfsw) - [Birsen Tezer](https://open.spotify.com/artist/3i5LEBNq1A00tgvcmB97vV?si=cJcyFF_-RoK_ISGuTD2HMA) #favorite 
 - [İlk Şarkılar](https://open.spotify.com/album/7apRIODCAwfYPNlBxR725x?si=d5E-wNomR4iiv0rR8o1_zA) - [Fazıl Say](https://open.spotify.com/artist/15NSFL63oPhmpXLcZHny2N?si=-X4wh74PTPmtpkVJb_ngSA) #favorite 
