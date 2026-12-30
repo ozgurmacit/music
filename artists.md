@@ -128,6 +128,7 @@
 - [Turgut Alp Bekoğlu](https://open.spotify.com/artist/6HgC52zrEuMhWkWdEmqTso?si=i3GEBWmTTnS0orU83gUSrA)
 - [Uğur Dikmen](https://open.spotify.com/artist/0IC6wyVbuOfljWMo1SY8k3?si=DzMXMD4WR0Gmr1lWe-hkNA)
 - [Van Halen](https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K?si=nhdYreMATsaALOzuGZ2VaQ)
+- [Yann Tiersen](https://open.spotify.com/artist/00sazWvoTLOqg5MFwC68Um?si=CWFHrO0ES3mtP_-JDniqoA)
 - [Yavuz Çetin](https://open.spotify.com/artist/4inwzuD2iBZK8Ck3ft7Wlk?si=4E6GS3wbRtiAHJdjTfhUHg)
 - [Yeni Türkü](https://open.spotify.com/artist/5Oo6D3FLRpWjgBn0mqfiA3?si=hLLiLmyIQ_edJ1S91fkdiw)
 - [Yıldız İbrahimova](https://open.spotify.com/artist/0gY2lNJ6Lkkul3emjvqU9j?si=euzM88vhR7KJz6Bci8MhUg)
