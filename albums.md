@@ -195,7 +195,7 @@
 - [Pencere Önü Çiçeği](https://open.spotify.com/album/4CBwtyWHhOJvTXvcqUEixj?si=LzYZvGq4ReWC2LJQ5w5hKw) - [Fikret Kızılok](https://open.spotify.com/artist/6RXvZtTyld421VPmJtLqkL?si=V_4nRP9DSuGgjAzAb0Vrwg), [Bülent Ortaçgil](https://open.spotify.com/artist/1eY7YyYjc9jGnsHdJka906?si=uBHer_F1R8aAHmawbXCZBg) #favorite 
 - [Pir Sultan'dan Levni'ye](https://open.spotify.com/album/0LU2UBlCiFSusnB6PNQw0A?si=5DGfH9DxQcaXIObadofziQ) - [Ruhi Su](https://open.spotify.com/artist/5DmyXzZgwTmnHVsNtlb4bl?si=7E_fCjF-RXOyW_TaxuvQTg)
 - [Şafak Türküsü](https://open.spotify.com/album/3yArrR3MGhch4spVSs79vY?si=H4rwwX6gToiY7synTX29aw) - [Ahmet Kaya](https://open.spotify.com/artist/1Y2FwScblyMxpLTrNdfwyU?si=ejXpHTknTh-Tx4-kySC3_Q)
-- [Tango: Zero Hour](https://open.spotify.com/album/6NNvUtOmrKH7DlRUfnbx7d?si=r7XWN6Y5RBebnWqwL814Dw) - [Astor Piazzolla](https://open.spotify.com/artist/7dsugSamBB7enWE2IrlbFg?si=EH8MkE9GTMWFxVTDHIYt4A)
+- [Tango: Zero Hour](https://open.spotify.com/album/6NNvUtOmrKH7DlRUfnbx7d?si=r7XWN6Y5RBebnWqwL814Dw) - [Astor Piazzolla](https://open.spotify.com/artist/7dsugSamBB7enWE2IrlbFg?si=EH8MkE9GTMWFxVTDHIYt4A) and the New Tango Quintet
 - [Vak the Rock](https://open.spotify.com/album/7t9jcpK5jtwaRc8wQ29Vin?si=KuPK3o-nR2WXCaAiD2iYow) - [MFÖ](https://open.spotify.com/artist/2jbrqAuwSdvwcMTbtvncND?si=c6RcVAQeQwyKLLUvvaX5Ug)
 # 1987
 - [Appetite for Destruction](https://open.spotify.com/album/3I9Z1nDCL4E0cP62flcbI5?si=STyW2BBnRBidZ0QWqDoRoQ) - [Guns N' Roses](https://open.spotify.com/artist/3qm84nBOXUEQ2vnTfUTTFC?si=ywhLBZpfThaRpX7ua9sEYw)
