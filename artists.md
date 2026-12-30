@@ -57,6 +57,7 @@
 - [Jülide Özçelik](https://open.spotify.com/artist/6pGwxFTe6ONT92Rb7v5wx2?si=yjMXEwMhRsub3BuSjQDJBw)
 - [Kardeş Türküler](https://open.spotify.com/artist/3MbsT2QoYOphVRqqMPQksZ?si=P9IL2IocRUC83I4GGesezA)
 - [Kazım Koyuncu](https://open.spotify.com/artist/03YhQQYWzaAU3HAQAJzIHG?si=KDBxM4jUSmuokKu3KOJ3Yw)
+- [King Crimson](https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi?si=8g-EnuhSRjKnZ3ZmT-YVXg)
 - [Korn](https://open.spotify.com/artist/3RNrq3jvMZxD9ZyoOZbQOD?si=F9SDOsI8RqinerL5exJKbA)
 - [Kult](https://open.spotify.com/artist/3QrpmDKMmvcSUTHH8xED93?si=-TvumGRQTEKtRyx0YuYrEg)
 - [Kultur Shock](https://open.spotify.com/artist/375M0kA14wq7ILBObdszNf?si=RPKDMkNcRyuV5lYDElsisw)
